@@ -29,3 +29,18 @@
 .church-pastor strong{color:var(--navy)}
 @media(max-width:900px){.church-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:700px){.church-grid{grid-template-columns:1fr}}
+
+
+/* Temporary Sendwave / MTN Mobile Money donations */
+.donations{background:#fff}
+.donation-panel{max-width:820px;margin:auto;padding:34px;background:#f7f8fa;border:1px solid #e5e9ef;border-top:4px solid var(--gold);box-shadow:0 8px 24px #12243a08}
+.donation-intro{font-size:15px;line-height:1.7;color:#526071;text-align:center;margin:0 0 24px}
+.donation-details{display:grid;gap:0;border:1px solid #e2e7ed;background:#fff}
+.donation-details>div{display:flex;justify-content:space-between;gap:18px;padding:16px 18px;border-bottom:1px solid #e9edf1}
+.donation-details>div:last-child{border-bottom:0}
+.donation-details span{font-size:13px;color:var(--muted)}
+.donation-details strong{font-size:14px;color:var(--navy);text-align:right;overflow-wrap:anywhere}
+.donation-number{letter-spacing:.03em}
+.donation-note{font-size:13px;line-height:1.7;color:#526071;margin:22px 0 12px}
+.donation-status{font-size:12px;line-height:1.6;color:#806323;background:#f5efdf;padding:13px 15px;margin:0}
+@media(max-width:600px){.donation-panel{padding:22px 17px}.donation-details>div{flex-direction:column;gap:5px}.donation-details strong{text-align:left}}
