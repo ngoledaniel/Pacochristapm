@@ -16,3 +16,16 @@
   border-radius:4px;
   background:#f1f3f5;
 }
+
+
+/* Church branches and pastors */
+.churches{background:#f7f8fa}
+.church-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;max-width:1150px;margin:auto}
+.church-card{background:#fff;padding:30px 25px;border:1px solid #e7eaf0;border-top:3px solid var(--gold);box-shadow:0 8px 24px #12243a08}
+.church-number{font:700 13px 'DM Sans';color:var(--gold)}
+.church-card h3{font:700 21px 'Playfair Display',serif;color:var(--navy);margin:12px 0 8px}
+.church-location{font-size:13px;color:var(--muted);margin:0 0 15px}
+.church-pastor{font-size:14px;color:#526071;margin:0}
+.church-pastor strong{color:var(--navy)}
+@media(max-width:900px){.church-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:700px){.church-grid{grid-template-columns:1fr}}
