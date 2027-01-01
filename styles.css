@@ -109,3 +109,36 @@
   );
   z-index: -1;
 }
+
+
+/* International programme country tabs */
+.country-tabs{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;max-width:900px;margin:0 auto 30px}
+.country-tab{border:1px solid #dfe4eb;background:#fff;color:var(--navy);padding:13px 24px;border-radius:4px;font:700 14px 'DM Sans',sans-serif;cursor:pointer;transition:background .2s,border-color .2s,color .2s}
+.country-tab:hover{border-color:var(--gold);background:#fbf8ef}
+.country-tab.active{background:var(--navy);border-color:var(--navy);color:#fff;box-shadow:0 5px 15px #10243b20}
+.country-panel[hidden]{display:none}
+.country-intro{text-align:center;max-width:760px;margin:0 auto 28px}
+.country-intro h3{font:700 clamp(22px,3vw,29px)/1.25 'Playfair Display',serif;color:var(--navy);margin:0 0 8px}
+.country-intro p{color:var(--muted);margin:0}
+.photo-coming{margin-top:16px!important;padding:30px 12px;border:1px dashed #d6dce4;background:#fafbfc;color:#7b8794!important;text-align:center;font-size:12px!important;border-radius:4px}
+@media(max-width:700px){.country-tabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.country-tab{padding:13px 8px;font-size:13px}.country-intro{margin-bottom:22px}}
+
+
+/* International programme country tabs */
+.country-tabs{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;max-width:900px;margin:0 auto 30px}
+.country-tab{border:1px solid #dfe4eb;background:#fff;color:var(--navy);padding:13px 24px;border-radius:4px;font:700 14px 'DM Sans',sans-serif;cursor:pointer;transition:background .2s,border-color .2s,color .2s}
+.country-tab:hover{border-color:var(--gold);background:#fbf8ef}
+.country-tab.active{background:var(--navy);border-color:var(--navy);color:#fff;box-shadow:0 5px 15px #10243b20}
+.country-panel[hidden]{display:none}
+.country-intro{text-align:center;max-width:760px;margin:0 auto 28px}
+.country-intro h3{font:700 clamp(22px,3vw,29px)/1.25 'Playfair Display',serif;color:var(--navy);margin:0 0 8px}
+.country-intro p{color:var(--muted);margin:0}
+.photo-coming{margin-top:16px!important;padding:30px 12px;border:1px dashed #d6dce4;background:#fafbfc;color:#7b8794!important;text-align:center;font-size:12px!important;border-radius:4px}
+@media(max-width:700px){.country-tabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.country-tab{padding:13px 8px;font-size:13px}.country-intro{margin-bottom:22px}}
+
+/* Asia programme photographs and ministry videos */
+.asia-video-gallery{margin-top:34px}
+.asia-video-gallery h3{color:var(--navy);margin:0 0 16px;text-align:center}
+.asia-video-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.asia-video-grid video{display:block;width:100%;max-height:420px;object-fit:contain;background:#101820;border-radius:6px}
+@media(max-width:700px){.asia-video-grid{grid-template-columns:1fr}}
