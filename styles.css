@@ -142,3 +142,48 @@
 .asia-video-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
 .asia-video-grid video{display:block;width:100%;max-height:420px;object-fit:contain;background:#101820;border-radius:6px}
 @media(max-width:700px){.asia-video-grid{grid-template-columns:1fr}}
+
+.churches-section {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.church-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  max-width: 1100px;
+  margin: 30px auto;
+}
+
+.church-card {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+}
+
+.church-card img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 10px;
+}
+
+.church-card h3 {
+  color: #10264b;
+  margin: 18px 0 10px;
+}
+
+.church-card p {
+  color: #444;
+  line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+  .church-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
